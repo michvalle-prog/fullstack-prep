@@ -1,0 +1,40 @@
+# Fullstack Prep 🚀
+Bootcamp personal intensivo de 6 semanas → objetivo: dominar fundamentos de frontend y llegar a React.
+
+## 📅 Plan de estudio
+
+### Semana 1 — HTML + CSS
+- [ ] Página de perfil semántica
+- [ ] Galería con Flexbox
+- [ ] Página de noticias con Grid
+- [ ] Landing page responsive
+
+### Semana 2 — JavaScript Básico
+- [ ] Variables, operadores, funciones
+- [ ] Juego "Adivina el número"
+- [ ] Lista de compras con arrays
+- [ ] Calculadora interactiva
+
+### Semana 3 — DOM y Eventos
+- [ ] Contador con botón
+- [ ] Lista de tareas dinámica
+- [ ] Formulario con validación
+- [ ] Dark/Light Mode
+
+### Semana 4 — JavaScript Avanzado
+- [ ] Callbacks y Promises
+- [ ] Consumo de API pública
+- [ ] Mini app de clima con API
+- [ ] Lector de noticias
+
+### Semana 5 — React Básico
+- [ ] Setup React con Vite
+- [ ] Componentes y props
+- [ ] useState + eventos
+- [ ] Lista de tareas en React
+
+### Semana 6 — React Intermedio
+- [ ] React Router
+- [ ] Consumo de APIs en React
+- [ ] Formularios y validaciones
+- [ ] Mini app de recetas/películas
